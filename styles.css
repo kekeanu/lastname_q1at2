@@ -1,0 +1,107 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+header {
+    height: 20vh;
+    border: 1px solid black;
+    background-color: lightskyblue;
+    padding: 20px;
+    text-align: center;
+    display: inline-block;
+    width: 100%;
+}
+
+.container {
+    font-size: 0;
+    width: 100%;
+}
+
+aside {
+    height: 55vh;
+    width: 20%;
+    display: inline-block;
+    vertical-align: top;
+    background-color: aqua;
+    padding: 10px;
+    font-size: 16px;
+    text-align: center;
+    line-height: 20;
+}
+
+.mid {
+    display: inline-block;
+    width: 60%;
+    height: 55vh;
+    vertical-align: top;
+    font-size: 16px;
+    text-align: center;
+}
+
+section {
+    height: 60%;
+    width: 100%;
+    padding: 5px;
+    background-color: antiquewhite;
+    display: inline-block;
+}
+
+article {
+    height: 40%;
+    width: 100%;
+    padding: 5px;
+    background-color: lightyellow;
+    display: inline-block;
+}
+
+footer {
+    height: 10vh;
+    background-color: lightskyblue;
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+}
+
+
+@media screen and (max-width: 600px) {
+    aside {
+        display: none;
+    }
+
+    aside:first-of-type {
+        display: inline-block;
+        width: 100%;
+        height: 15vh;
+    }
+
+    .mid {
+        width: 100%;
+        height: auto;
+    }
+
+    article,
+    section {
+        width: 100%;
+        padding: 10px;
+        margin: 0;
+        height: auto;
+    }
+
+    article {
+        margin-bottom: 0;
+        padding-left: 3vw;
+        padding-right: 3vw;
+    }
+
+    header,
+    section,
+    article {
+        height: 20vh;
+    }
+
+    footer {
+        height: 10vh;
+    }
+}
